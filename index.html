@@ -6,12 +6,12 @@
 <script src="index_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="index_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="index_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="index_files/libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="index_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <link href="index_files/libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="index_files/libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <link href="index_files/libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="index_files/libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.7.32">
+  <meta name="generator" content="quarto-1.10.18">
 
   <title>Presentation title</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -20,10 +20,16 @@
   <link rel="stylesheet" href="index_files/libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="index_files/libs/revealjs/dist/reveal.css">
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -98,7 +104,7 @@
     code span.vs { color: #20794d; } /* VerbatimString */
     code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   </style>
-  <link rel="stylesheet" href="index_files/libs/revealjs/dist/theme/quarto-3ddc7e59fd7f81f5f8de17eacbbf91ea.css">
+  <link rel="stylesheet" href="index_files/libs/revealjs/dist/theme/quarto-2d4847b171f9e41c976035ae7191e487.css">
   <link href="index_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="index_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="index_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -214,7 +220,7 @@
 <p>A pipeline toolkit for R</p>
 </div>
 <div class="date">
-<p>December 2025</p>
+<p>December 2026</p>
 </div>
 <div class="columns authors">
 <div class="column author" style="width:32%;">
@@ -346,27 +352,27 @@ Author name<br/>
 <p>Transform blocks of code into functions by wrapping them into <code>&lt;- function() { my_code }</code> and setting appropriate parameters.</p>
 <p><br></p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href=""></a>mydata     <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"mydata.csv"</span>)</span>
-<span id="cb1-2"><a href=""></a></span>
-<span id="cb1-3"><a href=""></a>data2      <span class="ot">&lt;-</span> <span class="fu">clean</span>(mydata)</span>
-<span id="cb1-4"><a href=""></a>data3      <span class="ot">&lt;-</span> <span class="fu">transform</span>(data2)</span>
-<span id="cb1-5"><a href=""></a>data4      <span class="ot">&lt;-</span> <span class="fu">erase_na</span>(data3)</span>
-<span id="cb1-6"><a href=""></a>data_clean <span class="ot">&lt;-</span> <span class="fu">transform</span>(data_4)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="" aria-label="1"></a>mydata     <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"mydata.csv"</span>)</span>
+<span id="cb1-2"><a href="" aria-label="2"></a></span>
+<span id="cb1-3"><a href="" aria-label="3"></a>data2      <span class="ot">&lt;-</span> <span class="fu">clean</span>(mydata)</span>
+<span id="cb1-4"><a href="" aria-label="4"></a>data3      <span class="ot">&lt;-</span> <span class="fu">transform</span>(data2)</span>
+<span id="cb1-5"><a href="" aria-label="5"></a>data4      <span class="ot">&lt;-</span> <span class="fu">erase_na</span>(data3)</span>
+<span id="cb1-6"><a href="" aria-label="6"></a>data_clean <span class="ot">&lt;-</span> <span class="fu">transform</span>(data_4)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p><br> <br></p>
 <div class="fragment">
 <div class="cell">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href=""></a>mydata  <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"mydata.csv"</span>)</span>
-<span id="cb2-2"><a href=""></a></span>
-<span id="cb2-3"><a href=""></a>wrangle <span class="ot">&lt;-</span> <span class="cf">function</span>(data){</span>
-<span id="cb2-4"><a href=""></a>  data2      <span class="ot">&lt;-</span> <span class="fu">clean</span>(data)</span>
-<span id="cb2-5"><a href=""></a>  data3      <span class="ot">&lt;-</span> <span class="fu">transform</span>(data2)</span>
-<span id="cb2-6"><a href=""></a>  data4      <span class="ot">&lt;-</span> <span class="fu">erase_na</span>(data3)</span>
-<span id="cb2-7"><a href=""></a>  data_clean <span class="ot">&lt;-</span> <span class="fu">transform</span>(data_4)</span>
-<span id="cb2-8"><a href=""></a>  <span class="fu">return</span>(data_clean)</span>
-<span id="cb2-9"><a href=""></a>}</span>
-<span id="cb2-10"><a href=""></a></span>
-<span id="cb2-11"><a href=""></a>data_clean <span class="ot">&lt;-</span> <span class="fu">wrangle</span>(mydata)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="" aria-label="1"></a>mydata  <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"mydata.csv"</span>)</span>
+<span id="cb2-2"><a href="" aria-label="2"></a></span>
+<span id="cb2-3"><a href="" aria-label="3"></a>wrangle <span class="ot">&lt;-</span> <span class="cf">function</span>(data){</span>
+<span id="cb2-4"><a href="" aria-label="4"></a>  data2      <span class="ot">&lt;-</span> <span class="fu">clean</span>(data)</span>
+<span id="cb2-5"><a href="" aria-label="5"></a>  data3      <span class="ot">&lt;-</span> <span class="fu">transform</span>(data2)</span>
+<span id="cb2-6"><a href="" aria-label="6"></a>  data4      <span class="ot">&lt;-</span> <span class="fu">erase_na</span>(data3)</span>
+<span id="cb2-7"><a href="" aria-label="7"></a>  data_clean <span class="ot">&lt;-</span> <span class="fu">transform</span>(data_4)</span>
+<span id="cb2-8"><a href="" aria-label="8"></a>  <span class="fu">return</span>(data_clean)</span>
+<span id="cb2-9"><a href="" aria-label="9"></a>}</span>
+<span id="cb2-10"><a href="" aria-label="10"></a></span>
+<span id="cb2-11"><a href="" aria-label="11"></a>data_clean <span class="ot">&lt;-</span> <span class="fu">wrangle</span>(mydata)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </section>
@@ -414,65 +420,69 @@ Author name<br/>
 <p>The pipeline is written in an R file, by default <code>Targets</code> looks for a <code>_targets.R</code> file located at the root of your project.</p>
 <p><strong>But</strong> this can be changed and the pipeline can be defined in an <code>R</code> file of your choice, you’ll have to set it up using the following (e.g.&nbsp;in your <code>make.R</code> file):</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href=""></a><span class="co"># ---- project execution</span></span>
-<span id="cb3-2"><a href=""></a>targets<span class="sc">::</span><span class="fu">tar_config_set</span>(</span>
-<span id="cb3-3"><a href=""></a>  <span class="at">store  =</span> <span class="st">"outputs/pipeline/"</span>,</span>
-<span id="cb3-4"><a href=""></a>  <span class="at">script =</span> <span class="st">"analyses/pipeline.R"</span></span>
-<span id="cb3-5"><a href=""></a>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="" aria-label="1"></a><span class="co"># ---- project execution</span></span>
+<span id="cb3-2"><a href="" aria-label="2"></a>targets<span class="sc">::</span><span class="fu">tar_config_set</span>(</span>
+<span id="cb3-3"><a href="" aria-label="3"></a>  <span class="at">store  =</span> <span class="st">"outputs/pipeline/"</span>,</span>
+<span id="cb3-4"><a href="" aria-label="4"></a>  <span class="at">script =</span> <span class="st">"analyses/pipeline.R"</span></span>
+<span id="cb3-5"><a href="" aria-label="5"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Note that we also specified a custom location to store the targets.</p>
 <p><br></p>
 <div class="fragment">
 <div class="cell">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href=""></a><span class="fu">library</span>(targets)</span>
-<span id="cb4-2"><a href=""></a></span>
-<span id="cb4-3"><a href=""></a><span class="fu">list</span>(</span>
-<span id="cb4-4"><a href=""></a>  <span class="co"># Make the workflow depends on the raw data file</span></span>
-<span id="cb4-5"><a href=""></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data_file, <span class="at">command =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"airquality.csv"</span>), </span>
-<span id="cb4-6"><a href=""></a>             <span class="at">format =</span> <span class="st">"file"</span>), </span>
-<span id="cb4-7"><a href=""></a>  </span>
-<span id="cb4-8"><a href=""></a>  <span class="co"># Read the data and return a data.frame</span></span>
-<span id="cb4-9"><a href=""></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data, <span class="at">command =</span> <span class="fu">read.csv</span>(raw_data_file)),</span>
-<span id="cb4-10"><a href=""></a>  </span>
-<span id="cb4-11"><a href=""></a>  <span class="co"># Transform the data</span></span>
-<span id="cb4-12"><a href=""></a>  <span class="fu">tar_target</span>(data, raw_data <span class="sc">%&gt;%</span> <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(Ozone))),</span>
-<span id="cb4-13"><a href=""></a>  </span>
-<span id="cb4-14"><a href=""></a>  <span class="co"># Explore the data (custom function)</span></span>
-<span id="cb4-15"><a href=""></a>  <span class="fu">tar_target</span>(hist, <span class="fu">hist</span>(data<span class="sc">$</span>Ozone)), </span>
-<span id="cb4-16"><a href=""></a>  </span>
-<span id="cb4-17"><a href=""></a>  <span class="co"># Model the data</span></span>
-<span id="cb4-18"><a href=""></a>  <span class="fu">tar_target</span>(fit, <span class="fu">lm</span>(Ozone <span class="sc">~</span> Wind <span class="sc">+</span> Temp, data))</span>
-<span id="cb4-19"><a href=""></a>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="" aria-label="1"></a><span class="fu">library</span>(targets)</span>
+<span id="cb4-2"><a href="" aria-label="2"></a></span>
+<span id="cb4-3"><a href="" aria-label="3"></a><span class="fu">tar_source</span>()</span>
+<span id="cb4-4"><a href="" aria-label="4"></a></span>
+<span id="cb4-5"><a href="" aria-label="5"></a><span class="fu">list</span>(</span>
+<span id="cb4-6"><a href="" aria-label="6"></a>  <span class="co"># Make the workflow depends on the raw data file</span></span>
+<span id="cb4-7"><a href="" aria-label="7"></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data_file, <span class="at">command =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"airquality.csv"</span>), </span>
+<span id="cb4-8"><a href="" aria-label="8"></a>             <span class="at">format =</span> <span class="st">"file"</span>), </span>
+<span id="cb4-9"><a href="" aria-label="9"></a>  </span>
+<span id="cb4-10"><a href="" aria-label="10"></a>  <span class="co"># Read the data and return a data.frame</span></span>
+<span id="cb4-11"><a href="" aria-label="11"></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data, <span class="at">command =</span> <span class="fu">read.csv</span>(raw_data_file)),</span>
+<span id="cb4-12"><a href="" aria-label="12"></a>  </span>
+<span id="cb4-13"><a href="" aria-label="13"></a>  <span class="co"># Transform the data</span></span>
+<span id="cb4-14"><a href="" aria-label="14"></a>  <span class="fu">tar_target</span>(data, raw_data <span class="sc">%&gt;%</span> <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(Ozone))),</span>
+<span id="cb4-15"><a href="" aria-label="15"></a>  </span>
+<span id="cb4-16"><a href="" aria-label="16"></a>  <span class="co"># Explore the data (custom function)</span></span>
+<span id="cb4-17"><a href="" aria-label="17"></a>  <span class="fu">tar_target</span>(hist, <span class="fu">hist</span>(data<span class="sc">$</span>Ozone)), </span>
+<span id="cb4-18"><a href="" aria-label="18"></a>  </span>
+<span id="cb4-19"><a href="" aria-label="19"></a>  <span class="co"># Model the data</span></span>
+<span id="cb4-20"><a href="" aria-label="20"></a>  <span class="fu">tar_target</span>(fit, <span class="fu">lm</span>(Ozone <span class="sc">~</span> Wind <span class="sc">+</span> Temp, data))</span>
+<span id="cb4-21"><a href="" aria-label="21"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </section>
 <section id="creating-the-pipeline-1" class="slide level2">
 <h2>Creating the pipeline</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href=""></a><span class="fu">library</span>(targets)</span>
-<span id="cb5-2"><a href=""></a></span>
-<span id="cb5-3"><a href=""></a><span class="fu">list</span>(</span>
-<span id="cb5-4"><a href=""></a>  <span class="co"># Make the workflow depends on the raw data file</span></span>
-<span id="cb5-5"><a href=""></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data_file, <span class="at">command =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"airquality.csv"</span>), </span>
-<span id="cb5-6"><a href=""></a>             <span class="at">format =</span> <span class="st">"file"</span>), </span>
-<span id="cb5-7"><a href=""></a>  </span>
-<span id="cb5-8"><a href=""></a>  <span class="co"># Read the data and return a data.frame</span></span>
-<span id="cb5-9"><a href=""></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data, <span class="at">command =</span> <span class="fu">read.csv</span>(raw_data_file)),</span>
-<span id="cb5-10"><a href=""></a>  </span>
-<span id="cb5-11"><a href=""></a>  <span class="co"># Transform the data</span></span>
-<span id="cb5-12"><a href=""></a>  <span class="fu">tar_target</span>(data, raw_data <span class="sc">%&gt;%</span> <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(Ozone))),</span>
-<span id="cb5-13"><a href=""></a>  </span>
-<span id="cb5-14"><a href=""></a>  <span class="co"># Explore the data (custom function)</span></span>
-<span id="cb5-15"><a href=""></a>  <span class="fu">tar_target</span>(hist, <span class="fu">hist</span>(data<span class="sc">$</span>Ozone)), </span>
-<span id="cb5-16"><a href=""></a>  </span>
-<span id="cb5-17"><a href=""></a>  <span class="co"># Model the data</span></span>
-<span id="cb5-18"><a href=""></a>  <span class="fu">tar_target</span>(fit, <span class="fu">lm</span>(Ozone <span class="sc">~</span> Wind <span class="sc">+</span> Temp, data))</span>
-<span id="cb5-19"><a href=""></a>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="" aria-label="1"></a><span class="fu">library</span>(targets)</span>
+<span id="cb5-2"><a href="" aria-label="2"></a></span>
+<span id="cb5-3"><a href="" aria-label="3"></a><span class="fu">tar_source</span>()</span>
+<span id="cb5-4"><a href="" aria-label="4"></a></span>
+<span id="cb5-5"><a href="" aria-label="5"></a><span class="fu">list</span>(</span>
+<span id="cb5-6"><a href="" aria-label="6"></a>  <span class="co"># Make the workflow depends on the raw data file</span></span>
+<span id="cb5-7"><a href="" aria-label="7"></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data_file, <span class="at">command =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"airquality.csv"</span>), </span>
+<span id="cb5-8"><a href="" aria-label="8"></a>             <span class="at">format =</span> <span class="st">"file"</span>), </span>
+<span id="cb5-9"><a href="" aria-label="9"></a>  </span>
+<span id="cb5-10"><a href="" aria-label="10"></a>  <span class="co"># Read the data and return a data.frame</span></span>
+<span id="cb5-11"><a href="" aria-label="11"></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data, <span class="at">command =</span> <span class="fu">read.csv</span>(raw_data_file)),</span>
+<span id="cb5-12"><a href="" aria-label="12"></a>  </span>
+<span id="cb5-13"><a href="" aria-label="13"></a>  <span class="co"># Transform the data</span></span>
+<span id="cb5-14"><a href="" aria-label="14"></a>  <span class="fu">tar_target</span>(data, raw_data <span class="sc">%&gt;%</span> <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(Ozone))),</span>
+<span id="cb5-15"><a href="" aria-label="15"></a>  </span>
+<span id="cb5-16"><a href="" aria-label="16"></a>  <span class="co"># Explore the data (custom function)</span></span>
+<span id="cb5-17"><a href="" aria-label="17"></a>  <span class="fu">tar_target</span>(hist, <span class="fu">hist</span>(data<span class="sc">$</span>Ozone)), </span>
+<span id="cb5-18"><a href="" aria-label="18"></a>  </span>
+<span id="cb5-19"><a href="" aria-label="19"></a>  <span class="co"># Model the data</span></span>
+<span id="cb5-20"><a href="" aria-label="20"></a>  <span class="fu">tar_target</span>(fit, <span class="fu">lm</span>(Ozone <span class="sc">~</span> Wind <span class="sc">+</span> Temp, data))</span>
+<span id="cb5-21"><a href="" aria-label="21"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="fragment">
 <p>then visualise it:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href=""></a>targets<span class="sc">::</span><span class="fu">tar_visnetwork</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="" aria-label="1"></a>targets<span class="sc">::</span><span class="fu">tar_visnetwork</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -511,7 +521,7 @@ Author name<br/>
 </div>
 <p>Once the pipeline is ready and inspected via targets::tar_visnetwork(), you can run it with:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href=""></a>targets<span class="sc">::</span><span class="fu">tar_make</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="" aria-label="1"></a>targets<span class="sc">::</span><span class="fu">tar_make</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="fragment">
 <div class="quarto-figure quarto-figure-center">
@@ -525,7 +535,7 @@ Author name<br/>
 <h2>Running the pipeline</h2>
 <p>And inspect it again:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href=""></a>targets<span class="sc">::</span><span class="fu">tar_visnetwork</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="" aria-label="1"></a>targets<span class="sc">::</span><span class="fu">tar_visnetwork</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -541,9 +551,9 @@ Author name<br/>
 <li><code>Loading</code> a target in the current workspace:</li>
 </ul>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href=""></a>targets<span class="sc">::</span><span class="fu">tar_load</span>(<span class="st">"hist"</span>)</span>
-<span id="cb9-2"><a href=""></a></span>
-<span id="cb9-3"><a href=""></a><span class="fu">plot</span>(hist)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="" aria-label="1"></a>targets<span class="sc">::</span><span class="fu">tar_load</span>(<span class="st">"hist"</span>)</span>
+<span id="cb9-2"><a href="" aria-label="2"></a></span>
+<span id="cb9-3"><a href="" aria-label="3"></a><span class="fu">plot</span>(hist)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -559,9 +569,9 @@ Author name<br/>
 <li><code>Reading</code> a target value and assign it to a new object:</li>
 </ul>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href=""></a>histo <span class="ot">&lt;-</span> targets<span class="sc">::</span><span class="fu">tar_read</span>(<span class="st">"hist"</span>)</span>
-<span id="cb10-2"><a href=""></a></span>
-<span id="cb10-3"><a href=""></a><span class="fu">plot</span>(histo)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="" aria-label="1"></a>histo <span class="ot">&lt;-</span> targets<span class="sc">::</span><span class="fu">tar_read</span>(<span class="st">"hist"</span>)</span>
+<span id="cb10-2"><a href="" aria-label="2"></a></span>
+<span id="cb10-3"><a href="" aria-label="3"></a><span class="fu">plot</span>(histo)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -579,47 +589,47 @@ Author name<br/>
 <p>Let’s modidify the target “hist” to use ggplot2 instead of R base graphics.</p>
 <p>We will create a function that generate a <code>ggplot2</code> histogram object and write it’s definition in <code>R/functions.R</code>:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href=""></a>R<span class="sc">/</span>functions.R</span>
-<span id="cb11-2"><a href=""></a></span>
-<span id="cb11-3"><a href=""></a>make_hist <span class="ot">&lt;-</span> <span class="cf">function</span>(dat) {</span>
-<span id="cb11-4"><a href=""></a>  </span>
-<span id="cb11-5"><a href=""></a>  <span class="co">#dat = targets::tar_read("data")</span></span>
-<span id="cb11-6"><a href=""></a>  </span>
-<span id="cb11-7"><a href=""></a>  ggplot2<span class="sc">::</span><span class="fu">ggplot</span>(<span class="at">data =</span> dat, <span class="at">mapping =</span> ggplot2<span class="sc">::</span><span class="fu">aes</span>(<span class="at">x =</span> Ozone)) <span class="sc">+</span></span>
-<span id="cb11-8"><a href=""></a>    ggplot2<span class="sc">::</span><span class="fu">geom_histogram</span>()</span>
-<span id="cb11-9"><a href=""></a>  </span>
-<span id="cb11-10"><a href=""></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="" aria-label="1"></a>R<span class="sc">/</span>functions.R</span>
+<span id="cb11-2"><a href="" aria-label="2"></a></span>
+<span id="cb11-3"><a href="" aria-label="3"></a>make_hist <span class="ot">&lt;-</span> <span class="cf">function</span>(dat) {</span>
+<span id="cb11-4"><a href="" aria-label="4"></a>  </span>
+<span id="cb11-5"><a href="" aria-label="5"></a>  <span class="co">#dat = targets::tar_read("data")</span></span>
+<span id="cb11-6"><a href="" aria-label="6"></a>  </span>
+<span id="cb11-7"><a href="" aria-label="7"></a>  ggplot2<span class="sc">::</span><span class="fu">ggplot</span>(<span class="at">data =</span> dat, <span class="at">mapping =</span> ggplot2<span class="sc">::</span><span class="fu">aes</span>(<span class="at">x =</span> Ozone)) <span class="sc">+</span></span>
+<span id="cb11-8"><a href="" aria-label="8"></a>    ggplot2<span class="sc">::</span><span class="fu">geom_histogram</span>()</span>
+<span id="cb11-9"><a href="" aria-label="9"></a>  </span>
+<span id="cb11-10"><a href="" aria-label="10"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>And modify the pipeline to use it:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb12" data-code-line-numbers="|17"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href=""></a><span class="fu">library</span>(targets)</span>
-<span id="cb12-2"><a href=""></a></span>
-<span id="cb12-3"><a href=""></a><span class="fu">tar_source</span>() <span class="co">#load functions in R/</span></span>
-<span id="cb12-4"><a href=""></a></span>
-<span id="cb12-5"><a href=""></a><span class="fu">list</span>(</span>
-<span id="cb12-6"><a href=""></a>  <span class="co"># Make the workflow depends on the raw data file</span></span>
-<span id="cb12-7"><a href=""></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data_file, <span class="at">command =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"airquality.csv"</span>), </span>
-<span id="cb12-8"><a href=""></a>             <span class="at">format =</span> <span class="st">"file"</span>), </span>
-<span id="cb12-9"><a href=""></a>  </span>
-<span id="cb12-10"><a href=""></a>  <span class="co"># Read the data and return a data.frame</span></span>
-<span id="cb12-11"><a href=""></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data, <span class="at">command =</span> <span class="fu">read.csv</span>(raw_data_file)),</span>
-<span id="cb12-12"><a href=""></a>  </span>
-<span id="cb12-13"><a href=""></a>  <span class="co"># Transform the data</span></span>
-<span id="cb12-14"><a href=""></a>  <span class="fu">tar_target</span>(data, raw_data <span class="sc">|&gt;</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(Ozone))),</span>
-<span id="cb12-15"><a href=""></a>  </span>
-<span id="cb12-16"><a href=""></a>  <span class="co"># Explore the data (custom function)</span></span>
-<span id="cb12-17"><a href=""></a>  <span class="fu">tar_target</span>(hist, <span class="fu">make_hist</span>(data)), </span>
-<span id="cb12-18"><a href=""></a>  </span>
-<span id="cb12-19"><a href=""></a>  <span class="co"># Model the data</span></span>
-<span id="cb12-20"><a href=""></a>  <span class="fu">tar_target</span>(fit, <span class="fu">lm</span>(Ozone <span class="sc">~</span> Wind <span class="sc">+</span> Temp, data))</span>
-<span id="cb12-21"><a href=""></a>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12" data-code-line-numbers="|17"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="" aria-label="1"></a><span class="fu">library</span>(targets)</span>
+<span id="cb12-2"><a href="" aria-label="2"></a></span>
+<span id="cb12-3"><a href="" aria-label="3"></a><span class="fu">tar_source</span>() <span class="co">#load functions in R/</span></span>
+<span id="cb12-4"><a href="" aria-label="4"></a></span>
+<span id="cb12-5"><a href="" aria-label="5"></a><span class="fu">list</span>(</span>
+<span id="cb12-6"><a href="" aria-label="6"></a>  <span class="co"># Make the workflow depends on the raw data file</span></span>
+<span id="cb12-7"><a href="" aria-label="7"></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data_file, <span class="at">command =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"airquality.csv"</span>), </span>
+<span id="cb12-8"><a href="" aria-label="8"></a>             <span class="at">format =</span> <span class="st">"file"</span>), </span>
+<span id="cb12-9"><a href="" aria-label="9"></a>  </span>
+<span id="cb12-10"><a href="" aria-label="10"></a>  <span class="co"># Read the data and return a data.frame</span></span>
+<span id="cb12-11"><a href="" aria-label="11"></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data, <span class="at">command =</span> <span class="fu">read.csv</span>(raw_data_file)),</span>
+<span id="cb12-12"><a href="" aria-label="12"></a>  </span>
+<span id="cb12-13"><a href="" aria-label="13"></a>  <span class="co"># Transform the data</span></span>
+<span id="cb12-14"><a href="" aria-label="14"></a>  <span class="fu">tar_target</span>(data, raw_data <span class="sc">|&gt;</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(Ozone))),</span>
+<span id="cb12-15"><a href="" aria-label="15"></a>  </span>
+<span id="cb12-16"><a href="" aria-label="16"></a>  <span class="co"># Explore the data (custom function)</span></span>
+<span id="cb12-17"><a href="" aria-label="17"></a>  <span class="fu">tar_target</span>(hist, <span class="fu">make_hist</span>(data)), </span>
+<span id="cb12-18"><a href="" aria-label="18"></a>  </span>
+<span id="cb12-19"><a href="" aria-label="19"></a>  <span class="co"># Model the data</span></span>
+<span id="cb12-20"><a href="" aria-label="20"></a>  <span class="fu">tar_target</span>(fit, <span class="fu">lm</span>(Ozone <span class="sc">~</span> Wind <span class="sc">+</span> Temp, data))</span>
+<span id="cb12-21"><a href="" aria-label="21"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="changing-the-pipeline-1" class="slide level2">
 <h2>Changing the pipeline</h2>
 <p>And inspect it again:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href=""></a>targets<span class="sc">::</span><span class="fu">tar_visnetwork</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="" aria-label="1"></a>targets<span class="sc">::</span><span class="fu">tar_visnetwork</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -631,7 +641,7 @@ Author name<br/>
 <h2>Changing the pipeline</h2>
 <p>And run it again:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href=""></a>targets<span class="sc">::</span><span class="fu">tar_make</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="" aria-label="1"></a>targets<span class="sc">::</span><span class="fu">tar_make</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p><br></p>
 <div class="quarto-figure quarto-figure-center">
@@ -721,16 +731,16 @@ Author name<br/>
 <section id="external-input-files-1" class="slide level2">
 <h2>External input files</h2>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href=""></a><span class="fu">library</span>(targets)</span>
-<span id="cb15-2"><a href=""></a></span>
-<span id="cb15-3"><a href=""></a>path_to_data <span class="ot">&lt;-</span> <span class="cf">function</span>() {</span>
-<span id="cb15-4"><a href=""></a>  <span class="st">"data/raw_data.csv"</span></span>
-<span id="cb15-5"><a href=""></a>}</span>
-<span id="cb15-6"><a href=""></a></span>
-<span id="cb15-7"><a href=""></a><span class="fu">list</span>(</span>
-<span id="cb15-8"><a href=""></a>  <span class="fu">tar_target</span>(raw_data_file, <span class="fu">path_to_data</span>(), <span class="at">format =</span> <span class="st">"file"</span>),</span>
-<span id="cb15-9"><a href=""></a>  <span class="fu">tar_target</span>(raw_data, <span class="fu">read.csv</span>(raw_data_file))</span>
-<span id="cb15-10"><a href=""></a>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="" aria-label="1"></a><span class="fu">library</span>(targets)</span>
+<span id="cb15-2"><a href="" aria-label="2"></a></span>
+<span id="cb15-3"><a href="" aria-label="3"></a>path_to_data <span class="ot">&lt;-</span> <span class="cf">function</span>() {</span>
+<span id="cb15-4"><a href="" aria-label="4"></a>  <span class="st">"data/raw_data.csv"</span></span>
+<span id="cb15-5"><a href="" aria-label="5"></a>}</span>
+<span id="cb15-6"><a href="" aria-label="6"></a></span>
+<span id="cb15-7"><a href="" aria-label="7"></a><span class="fu">list</span>(</span>
+<span id="cb15-8"><a href="" aria-label="8"></a>  <span class="fu">tar_target</span>(raw_data_file, <span class="fu">path_to_data</span>(), <span class="at">format =</span> <span class="st">"file"</span>),</span>
+<span id="cb15-9"><a href="" aria-label="9"></a>  <span class="fu">tar_target</span>(raw_data, <span class="fu">read.csv</span>(raw_data_file))</span>
+<span id="cb15-10"><a href="" aria-label="10"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="several-independant-input-files" class="slide level2">
@@ -740,22 +750,22 @@ Author name<br/>
 <p>This is not optimal at all. Using the argument <code>pattern</code> solve this by providing a way to dynamically create targets for each input file.</p>
 <p>Here is a pipeline that begins with data files and loads each into a different dynamic branch.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href=""></a><span class="fu">library</span>(targets)</span>
-<span id="cb16-2"><a href=""></a></span>
-<span id="cb16-3"><a href=""></a><span class="fu">list</span>(</span>
-<span id="cb16-4"><a href=""></a>  <span class="fu">tar_target</span>(paths, <span class="fu">c</span>(<span class="st">"data_file_1.csv"</span>, <span class="st">"data_file_2.csv"</span>)),</span>
-<span id="cb16-5"><a href=""></a>  <span class="fu">tar_target</span>(files, paths, <span class="at">format =</span> <span class="st">"file"</span>, <span class="at">pattern =</span> <span class="fu">map</span>(paths)),</span>
-<span id="cb16-6"><a href=""></a>  <span class="fu">tar_target</span>(data, <span class="fu">read.csv</span>(files), <span class="at">pattern =</span> <span class="fu">map</span>(files))</span>
-<span id="cb16-7"><a href=""></a>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="" aria-label="1"></a><span class="fu">library</span>(targets)</span>
+<span id="cb16-2"><a href="" aria-label="2"></a></span>
+<span id="cb16-3"><a href="" aria-label="3"></a><span class="fu">list</span>(</span>
+<span id="cb16-4"><a href="" aria-label="4"></a>  <span class="fu">tar_target</span>(paths, <span class="fu">c</span>(<span class="st">"data_file_1.csv"</span>, <span class="st">"data_file_2.csv"</span>)),</span>
+<span id="cb16-5"><a href="" aria-label="5"></a>  <span class="fu">tar_target</span>(files, paths, <span class="at">format =</span> <span class="st">"file"</span>, <span class="at">pattern =</span> <span class="fu">map</span>(paths)),</span>
+<span id="cb16-6"><a href="" aria-label="6"></a>  <span class="fu">tar_target</span>(data, <span class="fu">read.csv</span>(files), <span class="at">pattern =</span> <span class="fu">map</span>(files))</span>
+<span id="cb16-7"><a href="" aria-label="7"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>The <a href="https://docs.ropensci.org/tarchetypes/reference/tar_files.html"><code>tar_files()</code></a> function from the <a href="https://github.com/ropensci/tarchetypes"><code>tarchetypes</code></a> package is shorthand for the first two targets above.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb17"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href=""></a><span class="fu">library</span>(targets)</span>
-<span id="cb17-2"><a href=""></a></span>
-<span id="cb17-3"><a href=""></a><span class="fu">list</span>(</span>
-<span id="cb17-4"><a href=""></a>  tarchetypes<span class="sc">::</span><span class="fu">tar_files</span>(files, <span class="fu">c</span>(<span class="st">"data_file_1.csv"</span>, <span class="st">"data_file_2.csv"</span>)),</span>
-<span id="cb17-5"><a href=""></a>  <span class="fu">tar_target</span>(data, <span class="fu">read.csv</span>(files), <span class="at">pattern =</span> <span class="fu">map</span>(files))</span>
-<span id="cb17-6"><a href=""></a>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="" aria-label="1"></a><span class="fu">library</span>(targets)</span>
+<span id="cb17-2"><a href="" aria-label="2"></a></span>
+<span id="cb17-3"><a href="" aria-label="3"></a><span class="fu">list</span>(</span>
+<span id="cb17-4"><a href="" aria-label="4"></a>  tarchetypes<span class="sc">::</span><span class="fu">tar_files</span>(files, <span class="fu">c</span>(<span class="st">"data_file_1.csv"</span>, <span class="st">"data_file_2.csv"</span>)),</span>
+<span id="cb17-5"><a href="" aria-label="5"></a>  <span class="fu">tar_target</span>(data, <span class="fu">read.csv</span>(files), <span class="at">pattern =</span> <span class="fu">map</span>(files))</span>
+<span id="cb17-6"><a href="" aria-label="6"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="external-output-files" class="slide level2">
@@ -764,17 +774,17 @@ Author name<br/>
 <p>The only difference here is that the target’s R command writes to storage before it returns a value.</p>
 <p>For example, here is an output file target that saves a visualization.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb18"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href=""></a><span class="fu">tar_target</span>(plot_file, <span class="fu">save_plot_and_return_path</span>(), <span class="at">format =</span> <span class="st">"file"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="" aria-label="1"></a><span class="fu">tar_target</span>(plot_file, <span class="fu">save_plot_and_return_path</span>(), <span class="at">format =</span> <span class="st">"file"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Here, our custom <code>save_plot_and_return_path()</code> function does exactly what the name describes.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href=""></a>save_plot_and_return_path <span class="ot">&lt;-</span> <span class="cf">function</span>() {</span>
-<span id="cb19-2"><a href=""></a>  plot <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(mtcars) <span class="sc">+</span></span>
-<span id="cb19-3"><a href=""></a>    <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> wt, <span class="at">y =</span> mpg))</span>
-<span id="cb19-4"><a href=""></a>  <span class="fu">ggsave</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"outputs"</span>, <span class="st">"plot_file.png"</span>), plot, </span>
-<span id="cb19-5"><a href=""></a>         <span class="at">width =</span> <span class="dv">7</span>, <span class="at">height =</span> <span class="dv">7</span>)</span>
-<span id="cb19-6"><a href=""></a>  <span class="fu">return</span>(<span class="fu">file.path</span>(<span class="st">"outputs"</span>, <span class="st">"plot_file.png"</span>))</span>
-<span id="cb19-7"><a href=""></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="" aria-label="1"></a>save_plot_and_return_path <span class="ot">&lt;-</span> <span class="cf">function</span>() {</span>
+<span id="cb19-2"><a href="" aria-label="2"></a>  plot <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(mtcars) <span class="sc">+</span></span>
+<span id="cb19-3"><a href="" aria-label="3"></a>    <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> wt, <span class="at">y =</span> mpg))</span>
+<span id="cb19-4"><a href="" aria-label="4"></a>  <span class="fu">ggsave</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"outputs"</span>, <span class="st">"plot_file.png"</span>), plot, </span>
+<span id="cb19-5"><a href="" aria-label="5"></a>         <span class="at">width =</span> <span class="dv">7</span>, <span class="at">height =</span> <span class="dv">7</span>)</span>
+<span id="cb19-6"><a href="" aria-label="6"></a>  <span class="fu">return</span>(<span class="fu">file.path</span>(<span class="st">"outputs"</span>, <span class="st">"plot_file.png"</span>))</span>
+<span id="cb19-7"><a href="" aria-label="7"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section></section>
 <section>
@@ -817,7 +827,7 @@ Author name<br/>
 <h2>Literate programming</h2>
 <p>The target definition function to render Quarto documents is part of the <a href="https://docs.ropensci.org/tarchetypes/"><code>tarchetypes</code></a> <code>R</code> package and looks like this.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href=""></a>tarchetypes<span class="sc">::</span><span class="fu">tar_quarto</span>(report, <span class="st">"report.qmd"</span>) <span class="co"># Just defines a target object.</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="" aria-label="1"></a>tarchetypes<span class="sc">::</span><span class="fu">tar_quarto</span>(report, <span class="st">"report.qmd"</span>) <span class="co"># Just defines a target object.</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="fragment">
 <p>Because symbols <code>fit</code> and <code>hist</code> appear in the report via <code>tar_load()</code> and <code>tar_read()</code>, <code>targets</code> knows that <code>report</code> depends on <code>fit</code> and <code>hist</code>.</p>
@@ -832,29 +842,29 @@ Author name<br/>
 <h2>Literate programming</h2>
 <p>When we put the <code>report</code> target in the pipeline, these dependency relationships show up in the graph.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb21"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href=""></a><span class="fu">library</span>(targets)</span>
-<span id="cb21-2"><a href=""></a></span>
-<span id="cb21-3"><a href=""></a><span class="fu">tar_source</span>() <span class="co">#load functions in R/</span></span>
-<span id="cb21-4"><a href=""></a></span>
-<span id="cb21-5"><a href=""></a><span class="fu">list</span>(</span>
-<span id="cb21-6"><a href=""></a>  <span class="co"># Make the workflow depends on the raw data file</span></span>
-<span id="cb21-7"><a href=""></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data_file, <span class="at">command =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"airquality.csv"</span>), </span>
-<span id="cb21-8"><a href=""></a>             <span class="at">format =</span> <span class="st">"file"</span>), </span>
-<span id="cb21-9"><a href=""></a>  </span>
-<span id="cb21-10"><a href=""></a>  <span class="co"># Read the data and return a data.frame</span></span>
-<span id="cb21-11"><a href=""></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data, <span class="at">command =</span> <span class="fu">read.csv</span>(raw_data_file)),</span>
-<span id="cb21-12"><a href=""></a>  </span>
-<span id="cb21-13"><a href=""></a>  <span class="co"># Transform the data</span></span>
-<span id="cb21-14"><a href=""></a>  <span class="fu">tar_target</span>(data, raw_data <span class="sc">|&gt;</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(Ozone))),</span>
-<span id="cb21-15"><a href=""></a>  </span>
-<span id="cb21-16"><a href=""></a>  <span class="co"># Explore the data (custom function)</span></span>
-<span id="cb21-17"><a href=""></a>  <span class="fu">tar_target</span>(hist, <span class="fu">make_hist</span>(data)), </span>
-<span id="cb21-18"><a href=""></a>  </span>
-<span id="cb21-19"><a href=""></a>  <span class="co"># Model the data</span></span>
-<span id="cb21-20"><a href=""></a>  <span class="fu">tar_target</span>(fit, <span class="fu">lm</span>(Ozone <span class="sc">~</span> Wind <span class="sc">+</span> Temp, data)),</span>
-<span id="cb21-21"><a href=""></a>  </span>
-<span id="cb21-22"><a href=""></a>  tarchetypes<span class="sc">::</span><span class="fu">tar_quarto</span>(report, <span class="st">"report.qmd"</span>)</span>
-<span id="cb21-23"><a href=""></a>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="" aria-label="1"></a><span class="fu">library</span>(targets)</span>
+<span id="cb21-2"><a href="" aria-label="2"></a></span>
+<span id="cb21-3"><a href="" aria-label="3"></a><span class="fu">tar_source</span>() <span class="co">#load functions in R/</span></span>
+<span id="cb21-4"><a href="" aria-label="4"></a></span>
+<span id="cb21-5"><a href="" aria-label="5"></a><span class="fu">list</span>(</span>
+<span id="cb21-6"><a href="" aria-label="6"></a>  <span class="co"># Make the workflow depends on the raw data file</span></span>
+<span id="cb21-7"><a href="" aria-label="7"></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data_file, <span class="at">command =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"airquality.csv"</span>), </span>
+<span id="cb21-8"><a href="" aria-label="8"></a>             <span class="at">format =</span> <span class="st">"file"</span>), </span>
+<span id="cb21-9"><a href="" aria-label="9"></a>  </span>
+<span id="cb21-10"><a href="" aria-label="10"></a>  <span class="co"># Read the data and return a data.frame</span></span>
+<span id="cb21-11"><a href="" aria-label="11"></a>  <span class="fu">tar_target</span>(<span class="at">name =</span> raw_data, <span class="at">command =</span> <span class="fu">read.csv</span>(raw_data_file)),</span>
+<span id="cb21-12"><a href="" aria-label="12"></a>  </span>
+<span id="cb21-13"><a href="" aria-label="13"></a>  <span class="co"># Transform the data</span></span>
+<span id="cb21-14"><a href="" aria-label="14"></a>  <span class="fu">tar_target</span>(data, raw_data <span class="sc">|&gt;</span> dplyr<span class="sc">::</span><span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(Ozone))),</span>
+<span id="cb21-15"><a href="" aria-label="15"></a>  </span>
+<span id="cb21-16"><a href="" aria-label="16"></a>  <span class="co"># Explore the data (custom function)</span></span>
+<span id="cb21-17"><a href="" aria-label="17"></a>  <span class="fu">tar_target</span>(hist, <span class="fu">make_hist</span>(data)), </span>
+<span id="cb21-18"><a href="" aria-label="18"></a>  </span>
+<span id="cb21-19"><a href="" aria-label="19"></a>  <span class="co"># Model the data</span></span>
+<span id="cb21-20"><a href="" aria-label="20"></a>  <span class="fu">tar_target</span>(fit, <span class="fu">lm</span>(Ozone <span class="sc">~</span> Wind <span class="sc">+</span> Temp, data)),</span>
+<span id="cb21-21"><a href="" aria-label="21"></a>  </span>
+<span id="cb21-22"><a href="" aria-label="22"></a>  tarchetypes<span class="sc">::</span><span class="fu">tar_quarto</span>(report, <span class="st">"report.qmd"</span>)</span>
+<span id="cb21-23"><a href="" aria-label="23"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="literate-programming-5" class="slide level2">
@@ -870,8 +880,6 @@ Author name<br/>
 </section>
 <section id="recap-why-use-targets" class="slide level2">
 <h2>Recap: Why use targets?</h2>
-<blockquote>
-
 <ul>
 <li><p>Optimize your workflow</p></li>
 <li><p>Reproducible for others and your future self</p></li>
@@ -879,8 +887,6 @@ Author name<br/>
 <li><p>You can count on <strong>targets</strong>’s brain and work in a clean environment</p></li>
 <li><p>The package is well maintained and documented with a great <a href="https://books.ropensci.org/targets/">manual</a></p></li>
 </ul>
-
-</blockquote>
 <div class="fragment">
 <div class="columns">
 <div class="column">
@@ -1088,7 +1094,7 @@ Author name<br/>
         margin: 0.1,
 
         math: {
-          mathjax: 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js',
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
           config: 'TeX-AMS_HTML-full',
           tex2jax: {
             inlineMath: [['\\(','\\)']],
@@ -1200,13 +1206,14 @@ Author name<br/>
           e.clearSelection();
         }
         const getTextToCopy = function(trigger) {
-            const codeEl = trigger.previousElementSibling.cloneNode(true);
-            for (const childEl of codeEl.children) {
-              if (isCodeAnnotation(childEl)) {
-                childEl.remove();
-              }
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
             }
-            return codeEl.innerText;
+          }
+          return codeEl.innerText;
         }
         const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
           text: getTextToCopy

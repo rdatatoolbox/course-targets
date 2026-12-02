@@ -22,3 +22,5 @@ inst/doc
 .Rbuildignore
 
 /.quarto/
+
+**/*.quarto_ipynb

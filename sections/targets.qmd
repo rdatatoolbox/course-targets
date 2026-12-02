@@ -145,6 +145,8 @@ Note that we also specified a custom location to store the targets.
 
 library(targets)
 
+tar_source()
+
 list(
   # Make the workflow depends on the raw data file
   tar_target(name = raw_data_file, command = here::here("data", "airquality.csv"), 
@@ -173,6 +175,8 @@ list(
 #| echo: true
 
 library(targets)
+
+tar_source()
 
 list(
   # Make the workflow depends on the raw data file
@@ -679,15 +683,15 @@ As always, `tar_make()` will run the pipeline and compile the report.
 
 ## Recap: Why use targets?
 
-> - Optimize your workflow
->
-> - Reproducible for others and your future self
->
-> - 100% sure to be reproducible
->
-> - You can count on **targets**'s brain and work in a clean environment
->
-> - The package is well maintained and documented with a great [manual](https://books.ropensci.org/targets/)
+- Optimize your workflow
+
+- Reproducible for others and your future self
+
+- 100% sure to be reproducible
+
+- You can count on **targets**'s brain and work in a clean environment
+
+- The package is well maintained and documented with a great [manual](https://books.ropensci.org/targets/)
 
 . . .
 
